@@ -3,10 +3,9 @@ from pinecone import Pinecone
 import openai
 import tiktoken
 # 🔹 Set your API keys
-PINECONE_API_KEY = "pcsk_6WnFDr_HKxH2prWTKnzZwezQuYYaA38YZjxTK1UVt57iSafNCRfLiSMEMHftMPqGDDzNPn"
+PINECONE_API_KEY = ""
 PINECONE_INDEX_NAME = "my-ai"
-OPENAI_API_KEY = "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"
-
+OPENAI_API_KEY = ""
 # 🔹 Initialize Pinecone
 pc = Pinecone(api_key=PINECONE_API_KEY)
 
